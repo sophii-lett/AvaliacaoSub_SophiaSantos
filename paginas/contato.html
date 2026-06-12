@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="short icon" href="midias/favicon.ico">
+    <link rel="stylesheet" type="text/css" href="../estilos/style.css">
+    <link rel="stylesheet" href="../estilos/form.css">
+    <title>Borcelle news</title>
+</head>
+<body>
+    
+    <header>
+        <figure>
+            <img class="logo" src="../midias/logo.png">
+        </figure>
+        <h1> Borcelle news</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">Pagina Principal</a></li>
+            <li><a href="../paginas/sobre.html">Sobre</a></li>
+            <li><a href="../paginas/contato.html">Contatos</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <form id="formulario">
+    
+            <fieldset>
+                <legend>Formulário de Contato</legend>
+    
+                <label for="ipNome">Nome:</label>
+                <input type="text" id="ipNome" name="ipNome" required>
+    
+                <label for="iEmail">Email:</label>
+                <input type="email" id="iEmail" name="iEmail" required>
+    
+                <label for="iTelefone">Telefone:</label>
+                <input type="text" id="iTelefone" name="iTelefone" required>
+    
+                <label for="iEndereco">Endereço:</label>
+                <input type="text" id="iEndereco" name="iEndereco" required>
+    
+                <label for="iDataN">Data de nascimento:</label>
+                <input type="date" id="iDataN" name="iDataN" required>
+    
+                <label for="slMotivo">Onde nos conheceu?</label>
+                <select name="slMotivo" id="slMotivo">
+                    <option value="amigos">Amigos</option>
+                    <option value="redeSocial">Rede social</option>
+                    <option value="outros">Outros</option>
+                </select>
+    
+                <label for="Mensagem">Mensagem:</label>
+                <textarea name="mensagem" id="Mensagem" rows="5"></textarea>
+    
+                <button type="submit" onclick="mostrarDadosForm(event)">
+                    Enviar
+                </button>
+    
+            </fieldset>
+    
+        </form>
+    
+        <h2 id="resposta"></h2>
+        <br>
+        <p id="pNome"></p>
+        <p id="pEmail"></p>
+        <p id="pData"></p>
+        <p id="pMensagem"></p>
+        <p id="pMotivo"></p>
+    </main>
+    
+
+    <footer>
+        <section>
+            <a href="https://www.ifsp.edu.br/" target="_blank">Site Oficial</a>
+        <p>&copy; 2026 Borcelle News. Todos os direitos reservados.</p>
+
+        <nav class="footer-redes" aria-label="Redes sociais do IFSP">
+            <ul>
+                <li><a href="https://www.instagram.com/ifspoficial/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                <li><a href="https://www.facebook.com/IFSaoPaulo" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                <li><a href="https://www.youtube.com/@TVIFSP" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li><a href="https://www.ifsp.edu.br/" target="_blank" rel="noopener noreferrer">Site Oficial</a></li>
+            </ul>
+        </nav>
+
+        </section>
+        
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+*{
+    padding: 0;
+    margin: 0;
+
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+
+}
+
+:root{
+    --roxo_claro: #f5efff; 
+    --roxo_escuro: #8c52ff; 
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.logo{
+    width: 80px; 
+    height: 80px; 
+    border-radius: 50%;
+}
+
+BODY>header{ 
+    background-color: var(--roxo_claro); 
+    color:var(--roxo_escuro); 
+    display: flex; 
+    align-items: center; 
+    padding: 20px; 
+    position: fixed; 
+    top: 0;
+    width: 100%;
+    height: 80px;
+    justify-content: start;
+    z-index: 1100; 
+}
+
+nav{
+    background-color: var(--roxo_claro);
+    color:var(--roxo_escuro);
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    position: relative;
+    display: block;
+    clear: both;
+    margin-top: 110px;
+    z-index: 1000;
+}
+nav ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+nav ul li{
+    margin: 0 20px;
+}
+nav ul li a{
+    color: var(--roxo_escuro);
+    text-decoration: none; /*tira a linha do link*/
+}
+
+footer{
+    background-color: var(--roxo_claro);
+    color: var(--roxo_escuro);
+    text-align: center;
+    padding: 80px;
+    position: relative; /*o relative é pq conforme for adicionado elementos no main o footer desce, ele n fica fixo*/
+    width: 100%;
+    height: 70px;
+}
+
+
+@media (max-width: 768px){
+
+    header{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cards-noticias{
+        grid-template-columns: 1fr;
+    }
+
+    footer ul{
+        flex-direction: column;
+        gap: 10px;
+    }
+}
